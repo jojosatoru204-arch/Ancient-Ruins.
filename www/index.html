@@ -1,0 +1,25 @@
+<!doctype html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,maximum-scale=1,user-scalable=no,viewport-fit=cover">
+<title>Ancient Ruins</title>
+<link rel="stylesheet" href="./css/base.css">
+<script>
+// Bảng lỗi: chạy trước mọi module
+function showError(m){var b=document.getElementById('err');if(b){b.hidden=false;b.textContent+=m+'\n'}}
+addEventListener('error',function(e){showError(e.message?e.message+' @ '+e.filename+':'+e.lineno:'Không tải được: '+(e.target.src||e.target.href))},true);
+addEventListener('unhandledrejection',function(e){showError(String(e.reason))});
+</script>
+<script type="importmap">{"imports":{"three":"https://cdn.jsdelivr.net/npm/three@0.180.0/build/three.module.js"}}</script>
+</head>
+<body>
+<canvas id="game"></canvas>
+<div id="stickZone"><div id="stick" hidden><i></i></div></div>
+<button id="dbgBtn">Debug</button>
+<pre id="dbg" hidden></pre>
+<pre id="err" hidden></pre>
+<div id="rotate">Hãy xoay ngang điện thoại</div>
+<script type="module" src="./src/main.js"></script>
+</body>
+</html>
